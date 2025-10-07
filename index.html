@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chevy</title>
+</head>
+
+<body>
+    <header>
+        <h1>Chevrolet</h1>
+        <img src="./Public/Logo.jpg" alt="header pic" class="img-h1">
+        <p>Corvette Stingray</p>
+    </header>
+    <nav>
+        <a href="vehicle.html">Vehicle</a>
+        <a href="shop.html">Shop</a>
+    </nav>
+
+    <article style="background-image: url(./Public/Article.jpg);">
+        <img src="./Public/Article.jpg" alt="article">
+    </article>
+    <form>
+        <button type="menu">Build & Buy</button>
+        <br>
+        <br>
+        <button type="menu">View Inventory</button>
+    </form>
+    <main>
+        <h4>$68,300*_</h4>
+        <p>starting at</p>
+        <hr>
+        <h4>495*_</h4>
+        <p>Max avail. horsepower</p>
+        <hr>
+        <h4>2.9 seconds*_</h4>
+        <p>avail. 0 to 60 time</p>
+        <hr>
+        <h4>194 mph*_</h4>
+        <p>Top track speed</p>
+        <hr>
+        <img src="./Public/123.jpg" alt="epic" width="100%">
+    </main>
+
+    <h2>A dream becomes reality</h2>
+    <p>The performance you want and functionality you need. Stingray offers the perfect combination of performance
+        driving, sculpted design and cargo capacity.</p>
+    <img src="./Public/60.jpg" width="300">
+    <img src="./Public/61.jpg" width="300">
+    <br>
+    <br>
+    <h2>Design</h2>
+    <p>Stingray offers the ultimate blend of striking design, premium materials, and surprising versatility.</p>
+    <img src="./Public/63.jpg" width="300">
+    <h3>Step into luxury</h3>
+    <p>This cockpit combines advanced technology with expert craftsmanship, wrapped in genuine leather</p>
+    <h4>Top down, up for anything</h4>
+    <p>The stingray convertible features a power-retractable roof that flows seamlessly into the body design</p>
+    <img src="./Public/Res.jpg" width="300">
+    <h4>All eyes on you</h4>
+    <p>Newly re-designed for <strong>2025</strong>, the <strong>Z51</strong> spoiler turns head while you turn corners
+    </p>
+    <br>
+    <br>
+    <h4>Wheels and seats</h4>
+    <p>with multiple eye-catching leather seat designs to choose from and a variety of wheel options, there are even
+        more ways to customize your stingray.</p>
+
+    <div class="slideshow-container">
+        <div class="slider">
+            <img src="./Public/Seat1.jpg" width="300">
+            <img src="./Public/Seat2.jpg" width="300">
+            <img src="./Public/Seat3.jpg" width="300">
+            <img src="./Public/Tire1.jpg" width="300">
+            <img src="./Public/Tire2.jpg" width="300">
+            <img src="./Public/Tire3.jpg" width="300">
+            <img src="./Public/Tire4.jpg" width="300">
+        </div>
+        <button class="prev-btn">Previous</button>
+        <button class="next-btn">Next</button>
+
+</body>
+
+</html>
+
+<style>
+    body {
+        background-color: rgb(206, 156, 156);
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+    }
+
+    header {
+        background-color: gainsboro;
+        color: black;
+        text-align: center;
+        padding: 1rem;
+    }
+
+    nav a {
+        text-decoration: none;
+        padding: 8px 12px;
+        margin: 15px;
+        font-size: 14px;
+        color: rgb(235, 215, 215);
+        border-radius: 5px;
+        transition: background-color 0.3s ease;
+    }
+
+    .nav a:hover {
+        background-color: blue;
+    }
+
+    nav {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin: 10px 0;
+    }
+
+    article img {
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+        display: block;
+        max-width: 800px;
+        margin: 0 auto;
+    }
+
+    /*for screens smaller than 600px (phones)*/
+    @media (max-width:600px) {
+        header {
+            font-size: 1rem;
+            padding: 0.8rem;
+        }
+
+        nav {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        nav a {
+            display: block;
+            font-size: 16px;
+            padding: 10px 0;
+        }
+
+        article img {
+            width: 95%;
+        }
+    }
+
+    button {
+        width: 200px;
+        max-width: 100%;
+        padding: 15px;
+        border: none;
+        background-color: black;
+        color: beige;
+        border-radius: 6px;
+        font-family: 16px;
+        cursor: pointer;
+        transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    button:hover {
+        background-color: aqua;
+        transform: scale(1.03);
+    }
+
+    main {
+        max-width: 700px;
+        width: 90%;
+        margin: 20px auto;
+        padding: 20px;
+        background-color: black;
+        color: whitesmoke;
+        border-radius: 10px;
+        box-sizing: border-box;
+    }
+
+
+    h2::first-letter {
+        color: black;
+        font-size: 3rem;
+    }
+
+    .slideshow-container {
+        position: relative;
+        height: auto;
+        margin: 0 auto;
+        width: 90%;
+        max-width: 100%;
+        border-radius: 10px;
+        overflow: hidden;
+    }
+
+    @media (max-width:600px) {
+        button {
+            width: 90%;
+            font-size: 14px;
+            padding: 12px;
+        }
+
+        main {
+            width: 95%;
+            padding: 15px;
+            font-size: 0.95rem;
+        }
+
+        .slideshow-container {
+            width: 100%;
+            height: auto;
+        }
+
+        h2::first-letter {
+            font-size: 2.2rem;
+        }
+    }
+
+    .slider {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+        gap: 20px;
+        border-radius: 20px;
+        width: 100vw;
+    }
+
+    .slide img {
+        flex: 0 0 100vw;
+        scroll-snap-align: start;
+        padding: 20px;
+        text-align: center;
+        background: lightblue;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .slide.active {
+        display: block;
+    }
+
+    @media (max-width:600px) {
+        .slide img {
+            padding: 10px;
+        }
+
+    }
+</style>
